@@ -1,14 +1,46 @@
 {
   "name": "deadweight-mcp",
   "version": "1.0.0",
-  "description": "An MCP server that tells an agent what a dependency actually costs — before it recommends it.",
+  "description": "An MCP server that tells an agent what a dependency actually costs \u2014 before it recommends it.",
   "type": "module",
-  "bin": { "deadweight-mcp": "src/index.js" },
+  "bin": {
+    "deadweight-mcp": "src/index.js"
+  },
   "main": "src/index.js",
-  "files": ["src", "README.md", "LICENSE"],
-  "engines": { "node": ">=18" },
-  "scripts": { "start": "node src/index.js", "test": "node test/smoke.mjs" },
-  "keywords": ["mcp", "model-context-protocol", "npm", "bundle-size", "dependencies", "ai-agents"],
+  "files": [
+    "src",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "start": "node src/index.js",
+    "test": "node test/smoke.mjs"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "npm",
+    "bundle-size",
+    "dependencies",
+    "ai-agents"
+  ],
   "license": "MIT",
-  "dependencies": { "@modelcontextprotocol/sdk": "^1.32.3" }
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.3"
+  },
+  "author": "Mudit Sharma (https://github.com/isharmamudit)",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/isharmamudit/deadweight.git"
+  },
+  "homepage": "https://github.com/isharmamudit/deadweight#readme",
+  "bugs": {
+    "url": "https://github.com/isharmamudit/deadweight/issues"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
 }
